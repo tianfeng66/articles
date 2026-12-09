@@ -6,6 +6,7 @@
 
 | 日期 | 标题 |
 | --- | --- |
+| 2026-12-08 | [如果你还在问哪个Personal AI Agent 更好，就要被人笑话了](articles/2026-12-08-personal-ai-agent-not-the-same.md) |
 | 2026-12-06 | [AI 找到了互联网加密的软肋，却拒绝告诉你软在哪](articles/2026-12-06-ai-encryption-weakness.md) |
 | 2026-12-05 | [2.74万亿参数、便宜18倍：MiniMax M4实测，国产模型这次把桌子掀了](articles/2026-12-05-minimax-m4.md) |
 | 2026-11-27 | [混元 Hy3D 3.6 上线 Token Hub：200 万面是目标上限，先当底稿用](articles/2026-11-27-tencent-hunyuan-hy3d-3.6.md) |
